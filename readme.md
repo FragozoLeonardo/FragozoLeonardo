@@ -31,7 +31,7 @@ Rails application for Japanese language learning (Kanji, Vocabulary, Grammar).
 **Tech:**
 Rails 8, PostgreSQL, Hotwire
 
-👉 https://github.com/FragozoLeonardo/komorebi-app
+👉 [V1.0 MVP](https://komorebi-hnr8.onrender.com/)
 
 ---
 
