@@ -10,8 +10,6 @@ I'm a Backend Engineer building and maintaining Rails systems in production:
 clear domain models, well-designed APIs, tests that catch regressions, and code
 the next person can read. I work across the world, as a digital nomad, with my team.
 
-<!-- Optional: 🏢 Currently at <Company>, working on <what you do>. -->
-
 ## What I work with
 
 | Area | Tools |
@@ -36,19 +34,22 @@ the next person can read. I work across the world, as a digital nomad, with my t
 I keep building outside work to practice architecture and learn new tools.
 
 ### Komorebi · Rails 8, PostgreSQL, Hotwire
+
 Japanese study app for the JLPT (Kanji, Vocabulary, Grammar, Kana) with an
 adaptive SM-2 spaced-repetition scheduler.
+
 - Layered architecture with 16 documented design decisions (EN / PT / JA)
 - Read-only versioned REST API (`/api/v1`), with pagination and rate limiting
 - Structured logs, error reporting, background jobs, 5-job CI pipeline
-- 👉 [Live demo](https://komorebi-hnr8.onrender.com/) 
+- 👉 [Live demo](https://komorebi-hnr8.onrender.com/)
+
 ### Others
+
 - **Python tooling for Japanese study:** NLP with Sudachi, Whisper transcription, Anki deck generation.
 - **Android apps:** web apps packaged with Capacitor.
 - **Personal finance app:** offline-first, shipped as an APK.
 
 ## Info
 
-- 📍 Digital nomad
-- 🗣️ English: business level · Japanese: business level
+- 🗣️ English: business level · Japanese: JLPT N2 (business level)
 - 🔗 [LinkedIn](https://linkedin.com/in/leonardo-fragozo)
