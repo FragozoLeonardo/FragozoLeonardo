@@ -8,7 +8,7 @@
 
 I'm a Backend Engineer building and maintaining Rails systems in production:
 clear domain models, well-designed APIs, tests that catch regressions, and code
-the next person can read. I work remotely, as a digital nomad, with distributed teams.
+the next person can read. I work across the world, as a digital nomad, with my team.
 
 <!-- Optional: 🏢 Currently at <Company>, working on <what you do>. -->
 
